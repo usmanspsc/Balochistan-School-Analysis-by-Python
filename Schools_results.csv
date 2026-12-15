@@ -1,552 +1,593 @@
-UC,School
-Hanna (H-65),34
-Nawa Killi (H-50),7
-Kotwal (H-49),14
-Industrial (H-48),2
-Labour Colony (H-41),1
-Gol Masjid (H-39),6
-Chaman Phatak (H-25),2
-Sirki (H-38),7
-Tareen (H-36),1
-Uc-26 Imdad,0
-Uc-25 Chaman,0
-Afghan (H-24),1
-Haji Quadus (H-23),3
-Haji Ghaibi (H-22),3
-Uc-21 Barees,0
-Uc-20 Ghafoo,0
-Uc-19 Samand,0
-Balochi Street (H-18),3
-Killa Kasi (H-17),2
-Uc-16 Nasira,0
-Marriabad (H-15),1
-Said Abad (H-14),4
-Alamdar (H-13),7
-Sadiq Shaheed (H-11),2
-Uc-10 Zulfiq,0
-Muhammad Ali (H-9),1
-Sardar Essa Khan (H-8),0
-Faqir Muhammad (H-7),2
-Malik Akhter (H-6),2
-Patel (H-5),4
-Uc-4 Baldia,0
-Liaqat Bazar (H-3),6
-Ghafoor Durrani (H-2),2
-Shara Iqbal (H-1),5
-Panjpai (H-67),34
-Zarkoo (H-66),9
-Aghbarg (H-63),30
-Baleli (H-62),26
-Kuchlak (H-61),73
-Kechi Baig (H-59),48
-Shadizai (H-60),51
-Lore Karez (H-58),6
-Qambrani (H-57),6
-Ahmed khan (H-56),2
-Chashma jeo (H-55),6
-Poodgali (H-54),1
-Pashtoon Bagh (H-53),17
-Sabzal (H-52),11
-Sheikhmanda (H-51),11
-Uc-47 Raisan,0
-Uc-46 Arbab,0
-Rajab (H-45),1
-Ismail (H-44),4
-Shaboo (H-43),2
-Aalamoo (H-42),2
-Satellite Town (H-35),6
-Uc-34 Railwa,0
-Wahdat Colony (H-33),3
-Tirkha (H-32),3
-Deba (H-31),6
-Mano Jan (H-30),1
-Hudda (H-29),8
-Uc-28 Forest,0
-Uc-27 Jafar,0
-Kosh Kalat,0
-Kot Magsi,0
-Jhal Magsi,0
-Bagh,0
-Jiwani,0
-Suntsar,0
-Surbandar,0
-Gwadar North,0
-Pishukan,0
-Gwadar South,0
-Gwadar Centr,0
-Pasni North,0
-Pasni South,0
-Kallag,0
-Nalaint,0
-Ormara,0
-Hud,0
-Kharan Town,0
-Jangian,0
-Garang,0
-Tohmulk,0
-Jamark,0
-Kharan Town,0
-Rashoh,0
-Joda Kalat,0
-Sarawan,0
-Basima,0
-Shingir,0
-Soldan,0
-Plantak,0
-Nag,0
-Sothagan,0
-Ladgasht,0
-Sasol,0
-Zerina Khatt,0
-Zeedi,0
-Lizo,0
-Khand,0
-Balina Khatt,0
-Gazgi,0
-Faizabad,0
-Ferozabad,0
-Parko,0
-Tooktak,0
-Baghbana,0
-Sar Raij,0
-Killi Alam K,0
-Ornach,0
-Hazar Ganji,0
-Durnali,0
-Nal,0
-Goni Gresha,0
-Shaha Nooran,0
-Saroona,0
-Aranji,0
-Kanjier,0
-Loop,0
-Wadh,0
-Badari,0
-Waheer,0
-Sun Chakoo,0
-Abad Karkh,0
-Kharzan,0
-Ghat,0
-Noorgama Zeh,0
-Chashma,0
-Tunia,0
-Shoran,0
-Haftwali,0
-Kathan,0
-Sanni,0
-Chalgari,0
-Naushera,0
-Chander,0
-Mithri,0
-Ghazi,0
-Haji Shaher,0
-Dhadar,0
-Kot Raisani,0
-Mushkaf,0
-Aabgum,0
-Mach Town,0
-Kolpur,0
-Baroot,0
-Allahabad,0
-Gaddani,0
-Pathra,0
-Sakran,0
-Winder,0
-Sonmiani,0
-Wayara,0
-Kanraj,0
-Liari,0
-Lakhra,0
-Sheb,0
-Khenwari,0
-Uthal,0
-Dureji,0
-Lohi,0
-Kahore,0
-Welpat Shuma,0
-Gadore,0
-Welpat Janub,0
-Dalbadin Sad,0
-Aameri,0
-Chahalghazi,0
-Dalbadin Cit,0
-Plaug,0
-Chaghai,0
-Ziarat Blano,0
-Taftan,0
-Nokundi,0
- ,0
-Noshki Bazar,0
-Jamaldini,0
-Mengal,0
-Ahmad Wal,0
-Bagh Akmal,0
-Anam Bastan,0
-Dak,0
-Badini,0
-Keshangi,0
-Shahabzai,0
-Murghakibzai,0
-Meena Bazar,0
-Lakaband,0
-Babar,0
-Hassan Zai,0
-Sheikhan,0
-Gunj Muhalla,0
-Nasirabad,0
-Islamyar,0
-Babu Muhalla,0
-Appo Zai,0
-Wala Akram,0
-Sambazah,0
-Shaghalu,0
-Qamardin Kar,0
-Dahanasar,0
-Kapeep,0
-Manikhawa,0
-Ahmadi Dirga,0
-Shinghar Sou,0
-Shinghar Nor,0
-Mughal Kot,0
-Baloor,0
-Turbat,0
-Dandar,0
-Hoshab,0
-Pedrak,0
-Absar,0
-Sami,0
-Shahrak,0
-Ginnah,0
-Sarikhan,0
-Singanisar,0
-Gokdan,0
-Malikabad,0
-Nodiz,0
-Kalatur,0
-Nasirabad,0
-Nag,0
-Darubli,0
-Bit Bulleda,0
-Mehaz,0
-Alandoor,0
-Sia Gesi,0
-Badai,0
-Kunchti,0
-Kuddan,0
-Zaringbug,0
-Komeail,0
-Balngore,0
-Darachkoh,0
-Tagram,0
-Nazarabad,0
-Tump,0
-Balicha,0
-Gayab,0
-Soro,0
-Bullo,0
-Gomazi,0
-Spazend,0
-Splingi,0
-Sheikhwasil,0
-Panjpai,0
-Kirdgap,0
-Shoro,0
-Mustung - Ii,0
-Khadkocha,0
-Mustung - I,0
-Kareznoth,0
-Sorgaz,0
-Kanak,0
-Ghulam Prinz,0
-Hathiari,0
-Tobe,0
-Lakhorian,0
-Shana,0
-Shahdadzai,0
-Anjeera,0
-Nighar,0
-Sadar Surab,0
-Marap,0
-Zard,0
-Nicharah,0
-Iskaloo,0
-Dasht-e-goha,0
-Gozg,0
-Johan,0
-Mehmood Gohr,0
-Kalat,0
-Chappar,0
-Abdul Rehman,0
-Darozagi,0
-Segi,0
-Gulistan No.,0
-Gulistan No.,0
-Maizai,0
-Pir Alizai N,0
-Mousazai,0
-Jabzai,0
-Killa Abdull,0
-Roghani,0
-Mehmoodabad,0
-Old Chaman,0
-Chaman,0
-Farkhi,0
-Gurdinapki,0
-Boza,0
-Merayl Zai,0
-Serkitabi,0
-Dhanunazai,0
-Jilga,0
-Agbarg,0
-Zandra,33
-Kach,57
-Kawas,36
-Ziarat,47
-Choutair,11
-Saddar Samalan,30
-Poi,14
-Regorah,15
-Baghaw,18
-Issai,0
-Gramkan,0
-Khudabadan -,0
-Khudabadan -,0
-Sare Kalat T,0
-Tasp,0
-Chitkan,0
-Sordo,0
-Bonistan,0
-Kallag,0
-Washbood,0
-Gichk,0
-Keel Kaur,0
-Dasht Shahba,0
-Kohbun,0
-Parome,0
-Saranan,0
-Malazai,0
-Karbala,0
-Huram Zai,0
-Alizai,0
-Pishin Bazar,0
-Bazarkohna,0
-Malik Yar,0
-Ajram Shahiz,0
-Dub Khanzai,0
-Huram Zai,0
-Gangalzai,0
-Hajian Shaka,0
-Machan,0
-Manzari,0
-Mando Zai,0
-Kutt,0
-Kaza Viala,0
-Behram Khan,0
-Bagh,0
-Ziarat,0
-Barshore,0
-Yaru,0
-Bostan,0
-Khanzai,0
-Rod Mallzai,0
-Dilsora,0
-Dera Bugti T,0
-Sangseela,0
-Patra Lope,0
-Sangailah,0
-Shum Kalohas,0
-Phellawagh,0
-Baiker,0
-Sui,0
-Looti,0
-Gandoi,0
-Gulzar,0
-Kingri,0
-Sirkhawa,0
-Toisar,0
-Musakhel Sad,0
-Ghuryasa,0
-Drug,0
-Kewan,0
-Zam,0
-Wah Hassan K,0
-Chanre,0
-Ghare,0
-Gandawa,0
-Mirpur,0
-Barecha,0
-Hathare,0
-Panjeg,0
-Gishkaur,0
-Teertaj,0
-Camp Jhal Jh,0
-Korak Jhao,0
-Awaran,0
-Parwar,0
-Gujar,0
-Nowjoo,0
-Uc-12 Ghilza,0
-Killa Abdull,0
-Ghoshki (Ziarat Town),4
-Dera Bugti T,0
-Mehram,0
-Jalal Khan,0
-Winder,0
-Bela,0
-Baghao,0
-Chuharkot,0
-Eshani,0
-Naharkot,0
-Rakhni,0
-Rarkan,0
-Sadar Barkhan,0
-Bagh Head,0
-Gandakha,0
-Karia Phari,0
-Nushki Jadid,0
-Qabula,0
-Sobdarani,0
-Band Mank,0
-Cattle Farm,0
-Dirgi,0
-Ghari,0
-Hafeezabad,0
-Nasirabad,0
-Noor Pur,0
-Rojhan,0
-Samoo,0
-Unknown_62,0
-(urban),0
-Dirgi,0
-Gandar,0
-Hamid Pur,0
-Khudadad,0
-Noze Band,0
-Sanhri,0
-Sardar Sohbat Pur,0
-Unknown_24,0
-Unknown_25,0
-Unknown_26,0
-Unknown_27,0
-Unknown_28,0
-Unknown_29,0
-Unknown_30,0
-Unknown_31,0
-Unknown_32,0
-Unknown_33,0
-Unknown_34,0
-Unknown_35,0
-Unknown_36,0
-Unknown_37,0
-Unknown_38,0
-Unknown_39,0
-Unknown_40,0
-Unknown_41,0
-Unknown_42,0
-Unknown_43,0
-Unknown_44,0
-Unknown_45,0
-Unknown_46,0
-Unknown_47,0
-Unknown_48,0
-Unknown_49,0
-Unknown_50,0
-Unknown_51,0
-Unknown_52,0
-Unknown_53,0
-Unknown_54,0
-Unknown_55,0
-Unknown_56,0
-Unknown_57,0
-Unknown_58,0
-Unknown_59,0
-Unknown_60,0
-Unknown_61,0
-Unknown_63,0
-Unknown_64,0
-Unknown_65,0
-Unknown_66,0
-Unknown_7,0
-Badinai,0
-Kan Mehtar Zai,0
-Kanchogi,0
-Akhtar Zai,0
-Killa Saifullah,0
-Sheren Jogizai,0
-Tabli,0
-Loiband,0
-Murgha Faqir Zai,0
-Muslim Bagh,0
-Nasia,0
-Akhtar Zai,0
-Batuzai,0
-Musafirpur,0
-Gharbi Looni,0
-Lakhi,0
-Nasirabad,0
-Saddar Duki,0
-Sharqi Looni,0
-Thal,0
-Unknown_5,0
-Unknown_6,0
-Unknown_8,0
-Viala Duki,0
-Wahvi,0
-China Alizai,0
-Kach Amaqzai,0
-Lahore,0
-Poonga,0
-Saddar Bori,0
-Tore,0
-Unknown_20,0
-Unknown_21,0
-Unknown_22,0
-Unknown_23,0
-Unknown_3,0
-Unknown_4,0
-Allah Abad,0
-Gola Wah,0
-Kohang Tambo,0
-Manjhoo,0
-Chhattar,0
-Dolat Ghari,0
-Phuliji,0
-Shah Pur,0
-Bedar,0
-Monjhooti,0
-Quba Sher Khan,0
-Ali Abad,0
-Gola Wah,0
-Kharoos Wah,0
-Manjhoo Shori,0
-Unknown_10,0
-Unknown_11,0
-Unknown_12,0
-Unknown_13,0
-Unknown_14,0
-Unknown_15,0
-Unknown_16,0
-Unknown_17,0
-Unknown_18,0
-Unknown_19,0
-Unknown_9,0
-Babar Kach,0
-Lehri,0
-Theri Brahmani,0
-Tunia,0
-Unknown_2,0
-Babar Kach,0
-Babar Kach,0
-Kurak,0
-Mall,0
-Marghzani,0
-Talli,0
-Unknown_1,0
-Mawand,0
-Suffaid,0
-Nisao,0
-Kahan,0
-Karam Khan Shaher,0
-Uryani,0
-Pazza,0
- ,0
+﻿uc_id,Union_Council,Tehsil,District,School_Count,Existing_School_Count,Difference
+523,Poonga,Loralai,Loralai,268,0.0,268.0
+591,,,,261,0.0,261.0
+167,Kahore,Bela,Lasbela,190,0.0,190.0
+517,Viala Duki,Duki,Loralai,164,0.0,164.0
+56,Uc-34 Railwa,Chilton Town,Quetta,161,0.0,161.0
+549,Monjhooti,Dera murad jamali,Nasirabad,159,0.0,159.0
+329,Kallag,Panjgur,Panjgur,137,0.0,137.0
+296,Roghani,Chaman,Killa Abdullah,136,0.0,136.0
+495,Killa Saifullah,Killa Saifullah,Killa Saifullah,133,0.0,133.0
+408,Chuharkot,Barkhan,Barkhan,131,0.0,131.0
+199,Hassan Zai,Zhob,Zhob,122,0.0,122.0
+589,Uryani,Kohlu,Kohlu,121,0.0,121.0
+407,Baghao,Barkhan,Barkhan,111,0.0,111.0
+409,Eshani,Barkhan,Barkhan,111,0.0,111.0
+291,Maizai,Killa Abdullah,Killa Abdullah,109,0.0,109.0
+212,Manikhawa,Sherani,Zhob,108,0.0,108.0
+440,Hamid Pur,Sohbatpur,Jaffarabad,102,0.0,102.0
+100,Sasol,Khuzdar,Khuzdar,102,0.0,102.0
+361,Rod Mallzai,Karezat,Pishin,102,0.0,102.0
+360,Khanzai,Karezat,Pishin,97,0.0,97.0
+279,Iskaloo,Kalat,Kalat,96,0.0,96.0
+353,Kaza Viala,Barshore,Pishin,94,0.0,94.0
+421,Band Mank,Jhat Pat,Jaffarabad,91,0.0,91.0
+363,Dera Bugti T,Dera Bugti,Dera Bugti,91,0.0,91.0
+413,Rarkan,Barkhan,Barkhan,90,0.0,90.0
+43,Ahmed khan (H-56),Chilton Town,Quetta,87,2.0,85.0
+325,Tasp,Panjgur,Panjgur,86,0.0,86.0
+139,Naushera,Bhag,Bolan,85,0.0,85.0
+547,Bedar,Dera murad jamali,Nasirabad,84,0.0,84.0
+144,Dhadar,Dhadar,Bolan,82,0.0,82.0
+500,Muslim Bagh,Muslim Bagh,Killa Saifullah,82,0.0,82.0
+380,Drug,Musakhel,Musakhel,81,0.0,81.0
+266,Kanak,Mustung,Mustung,77,0.0,77.0
+89,Kharan Town,Kharan,Kharan,76,0.0,76.0
+175,Dalbadin Sad,Dall Badin,Chaghai,76,0.0,76.0
+309,Jilga,Dobandi,Killa Abdullah,75,0.0,75.0
+581,Marghzani,Sibi,Sibi,75,0.0,75.0
+499,Murgha Faqir Zai,Loi Band,Killa Saifullah,74,0.0,74.0
+141,Mithri,Dhadar,Bolan,71,0.0,71.0
+264,Kareznoth,Mustung,Mustung,71,0.0,71.0
+411,Rakhni,Barkhan,Barkhan,70,0.0,70.0
+492,Kan Mehtar Zai,Kan Mehtarzai,Killa Saifullah,69,0.0,69.0
+377,Toisar,Musakhel,Musakhel,68,0.0,68.0
+109,Parko,Khuzdar,Khuzdar,68,0.0,68.0
+192,Badini,Noshki,Noshki,68,0.0,68.0
+494,Akhtar Zai,Killa Saifullah,Killa Saifullah,67,0.0,67.0
+231,Nodiz,Turbat,Kech At Turbat,66,0.0,66.0
+578,Mall,Sibi,Sibi,66,0.0,66.0
+232,Kalatur,Turbat,Kech At Turbat,65,0.0,65.0
+357,Barshore,Barshore,Pishin,64,0.0,64.0
+255,Spazend,Dasht,Mustung,64,0.0,64.0
+179,Plaug,Dall Badin,Chaghai,63,0.0,63.0
+379,Ghuryasa,Musakhel,Musakhel,62,0.0,62.0
+372,Looti,Sui,Dera Bugti,62,0.0,62.0
+84,Kharan Town,Kharan,Kharan,61,0.0,61.0
+103,Lizo,Khuzdar,Khuzdar,61,0.0,61.0
+398,Nowjoo,Mashkai,Awaran,61,0.0,61.0
+308,Dhanunazai,Chaman,Killa Abdullah,60,0.0,60.0
+362,Dilsora,Karezat,Pishin,60,0.0,60.0
+521,Kach Amaqzai,Loralai,Loralai,59,0.0,59.0
+335,Parome,Gowargo,Panjgur,59,0.0,59.0
+444,Sanhri,Sohbatpur,Jaffarabad,59,0.0,59.0
+369,Phellawagh,Phellawagh,Dera Bugti,58,0.0,58.0
+501,Nasia,Muslim Bagh,Killa Saifullah,57,0.0,57.0
+238,Alandoor,Buleda,Kech At Turbat,57,0.0,57.0
+91,Joda Kalat,Kharan,Kharan,57,0.0,57.0
+281,Gozg,Kalat,Kalat,56,0.0,56.0
+428,Nasirabad,Jhat Pat,Jaffarabad,56,0.0,56.0
+394,Korak Jhao,Jhal Jhao,Awaran,55,0.0,55.0
+248,Nazarabad,Tump,Kech At Turbat,55,0.0,55.0
+150,Baroot,Hub,Lasbela,55,0.0,55.0
+93,Basima,Basima,Kharan,55,0.0,55.0
+512,Thal,Duki,Loralai,54,0.0,54.0
+493,Kanchogi,Kan Mehtarzai,Killa Saifullah,54,0.0,54.0
+390,Panjeg,Jhal Magsi,Jhal Magsi (kachhi),54,0.0,54.0
+39,Kechi Baig (H-59),Chilton Town,Quetta,54,48.0,6.0
+142,Ghazi,Dhadar,Bolan,53,0.0,53.0
+107,Faizabad,Khuzdar,Khuzdar,53,0.0,53.0
+98,Sothagan,Mushkhel,Kharan,53,0.0,53.0
+395,Awaran,Awaran,Awaran,52,0.0,52.0
+345,Dub Khanzai,Pishin,Pishin,52,0.0,52.0
+590,Pazza,Kohlu,Kohlu,51,0.0,51.0
+68,Jiwani,Jiwani,Gwadar,51,0.0,51.0
+381,Kewan,Musakhel,Musakhel,50,0.0,50.0
+131,Noorgama Zeh,Zehri,Khuzdar,50,0.0,50.0
+214,Shinghar Sou,Sherani,Zhob,50,0.0,50.0
+210,Dahanasar,Sherani,Zhob,50,0.0,50.0
+271,Shana,Surab,Kalat,49,0.0,49.0
+358,Yaru,Karezat,Pishin,49,0.0,49.0
+337,Malazai,Pishin,Pishin,48,0.0,48.0
+422,Cattle Farm,Jhat Pat,Jaffarabad,48,0.0,48.0
+336,Saranan,Pishin,Pishin,47,0.0,47.0
+439,Gandar,Sohbatpur,Jaffarabad,47,0.0,47.0
+506,Gharbi Looni,Duki,Loralai,46,0.0,46.0
+272,Shahdadzai,Surab,Kalat,46,0.0,46.0
+87,Tohmulk,Kharan,Kharan,45,0.0,45.0
+128,Abad Karkh,Moola,Khuzdar,45,0.0,45.0
+352,Kutt,Barshore,Pishin,44,0.0,44.0
+267,Ghulam Prinz,Mustung,Mustung,44,0.0,44.0
+588,Karam Khan Shaher,Kohlu,Kohlu,43,0.0,43.0
+130,Ghat,Zehri,Khuzdar,43,0.0,43.0
+282,Johan,Kalat,Kalat,43,0.0,43.0
+388,Barecha,Jhal Magsi,Jhal Magsi (kachhi),42,0.0,42.0
+242,Kuddan,Dasht,Kech At Turbat,42,0.0,42.0
+343,Malik Yar,Pishin,Pishin,41,0.0,41.0
+392,Teertaj,Awaran,Awaran,41,0.0,41.0
+73,Gwadar South,Gwadar,Gwadar,40,0.0,40.0
+414,Sadar Barkhan,Barkhan,Barkhan,40,0.0,40.0
+342,Bazarkohna,Pishin,Pishin,40,0.0,40.0
+261,Mustung - Ii,Mustung,Mustung,39,0.0,39.0
+284,Kalat,Kalat,Kalat,38,0.0,38.0
+319,Baghaw,Sinjavi,Ziarat,38,18.0,20.0
+190,Anam Bastan,Noshki,Noshki,38,0.0,38.0
+163,Khenwari,Uthal,Lasbela,38,0.0,38.0
+176,Aameri,Dall Badin,Chaghai,38,0.0,38.0
+385,Ghare,Gandawa,Jhal Magsi (kachhi),37,0.0,37.0
+136,Kathan,Sanni,Bolan,37,0.0,37.0
+265,Sorgaz,Mustung,Mustung,37,0.0,37.0
+293,Mousazai,Killa Abdullah,Killa Abdullah,37,0.0,37.0
+570,Lehri,Lehri,Sibi,36,0.0,36.0
+181,Ziarat Blano,Dall Badin,Chaghai,36,0.0,36.0
+386,Gandawa,Gandawa,Jhal Magsi (kachhi),36,0.0,36.0
+292,Pir Alizai N,Killa Abdullah,Killa Abdullah,36,0.0,36.0
+295,Killa Abdull,Killa Abdullah,Killa Abdullah,36,0.0,36.0
+585,Suffaid,Mawand,Kohlu,36,0.0,36.0
+384,Chanre,Gandawa,Jhal Magsi (kachhi),36,0.0,36.0
+152,Gaddani,Hub,Lasbela,35,0.0,35.0
+507,Lakhi,Duki,Loralai,35,0.0,35.0
+70,Surbandar,Gwadar,Gwadar,35,0.0,35.0
+246,Darachkoh,Dasht,Kech At Turbat,35,0.0,35.0
+356,Ziarat,Barshore,Pishin,34,0.0,34.0
+405,Winder,Hub,Lasbela,34,0.0,34.0
+129,Kharzan,Moola,Khuzdar,33,0.0,33.0
+367,Shum Kalohas,Phellawagh,Dera Bugti,33,0.0,33.0
+161,Lakhra,Uthal,Lasbela,33,0.0,33.0
+429,Noor Pur,Jhat Pat,Jaffarabad,33,0.0,33.0
+245,Balngore,Dasht,Kech At Turbat,32,0.0,32.0
+344,Ajram Shahiz,Pishin,Pishin,32,0.0,32.0
+584,Mawand,Mawand,Kohlu,32,0.0,32.0
+226,Ginnah,Turbat,Kech At Turbat,32,0.0,32.0
+442,Khudadad,Sohbatpur,Jaffarabad,31,0.0,31.0
+577,Kurak,Sibi,Sibi,30,0.0,30.0
+127,Sun Chakoo,Moola,Khuzdar,30,0.0,30.0
+189,Bagh Akmal,Noshki,Noshki,30,0.0,30.0
+252,Soro,Tump,Kech At Turbat,30,0.0,30.0
+416,Gandakha,Gandakha,Jaffarabad,29,0.0,29.0
+211,Kapeep,Sherani,Zhob,29,0.0,29.0
+314,Ziarat,Ziarat,Ziarat,29,47.0,-18.0
+51,Rajab (H-45),Chilton Town,Quetta,28,1.0,27.0
+34,Panjpai (H-67),Chilton Town,Quetta,28,34.0,-6.0
+165,Dureji,Dureji,Lasbela,28,0.0,28.0
+71,Gwadar North,Gwadar,Gwadar,28,0.0,28.0
+269,Tobe,Surab,Kalat,27,0.0,27.0
+573,Tunia,Lehri,Sibi,27,0.0,27.0
+420,Sobdarani,Gandakha,Jaffarabad,27,0.0,27.0
+538,Allah Abad,Baba kot,Nasirabad,27,0.0,27.0
+364,Sangseela,Dera Bugti,Dera Bugti,27,0.0,27.0
+250,Balicha,Tump,Kech At Turbat,27,0.0,27.0
+274,Nighar,Surab,Kalat,27,0.0,27.0
+186,Jamaldini,Noshki,Noshki,27,0.0,27.0
+80,Kallag,Pasni,Gwadar,27,0.0,27.0
+555,Kharoos Wah,Tamboo,Nasirabad,26,0.0,26.0
+48,Sheikhmanda (H-51),Chilton Town,Quetta,26,11.0,15.0
+446,Sardar Sohbat Pur,Sohbatpur,Jaffarabad,26,0.0,26.0
+65,Kot Magsi,Jhal Magsi,Jhal Magsi (kachhi),25,0.0,25.0
+195,Murghakibzai,Zhob,Zhob,25,0.0,25.0
+249,Tump,Tump,Kech At Turbat,25,0.0,25.0
+338,Karbala,Pishin,Pishin,25,0.0,25.0
+160,Liari,Uthal,Lasbela,25,0.0,25.0
+318,Regorah,Sinjavi,Ziarat,25,15.0,10.0
+423,Dirgi,Jhat Pat,Jaffarabad,25,0.0,25.0
+228,Singanisar,Turbat,Kech At Turbat,24,0.0,24.0
+230,Malikabad,Turbat,Kech At Turbat,24,0.0,24.0
+397,Gujar,Mashkai,Awaran,24,0.0,24.0
+166,Lohi,Dureji,Lasbela,24,0.0,24.0
+312,Kach,Ziarat,Ziarat,23,57.0,-34.0
+164,Uthal,Uthal,Lasbela,23,0.0,23.0
+373,Gandoi,Sui,Dera Bugti,23,0.0,23.0
+389,Hathare,Jhal Magsi,Jhal Magsi (kachhi),23,0.0,23.0
+116,Durnali,Naal,Khuzdar,23,0.0,23.0
+117,Nal,Naal,Khuzdar,23,0.0,23.0
+424,Ghari,Jhat Pat,Jaffarabad,23,0.0,23.0
+317,Poi,Sinjavi,Ziarat,23,14.0,9.0
+74,Gwadar Centr,Gwadar,Gwadar,23,0.0,23.0
+53,Shaboo (H-43),Chilton Town,Quetta,22,2.0,20.0
+268,Hathiari,Surab,Kalat,22,0.0,22.0
+438,Dirgi,Sohbatpur,Jaffarabad,22,0.0,22.0
+419,Qabula,Gandakha,Jaffarabad,21,0.0,21.0
+443,Noze Band,Sohbatpur,Jaffarabad,21,0.0,21.0
+510,Sharqi Looni,Duki,Loralai,21,0.0,21.0
+545,Phuliji,Chattar,Nasirabad,21,0.0,21.0
+82,Ormara,Ormara,Gwadar,21,0.0,21.0
+177,Chahalghazi,Dall Badin,Chaghai,21,0.0,21.0
+193,Keshangi,Noshki,Noshki,21,0.0,21.0
+270,Lakhorian,Surab,Kalat,21,0.0,21.0
+503,Batuzai,Shinkai,Killa Saifullah,21,0.0,21.0
+520,China Alizai,Loralai,Loralai,21,0.0,21.0
+148,Mach Town,Mach,Bolan,21,0.0,21.0
+151,Allahabad,Hub,Lasbela,21,0.0,21.0
+346,Huram Zai,Pishin,Pishin,21,0.0,21.0
+289,Gulistan No.,Gulistan,Killa Abdullah,20,0.0,20.0
+491,Badinai,Badinai,Killa Saifullah,20,0.0,20.0
+540,Kohang Tambo,Baba kot,Nasirabad,20,0.0,20.0
+191,Dak,Noshki,Noshki,20,0.0,20.0
+187,Mengal,Noshki,Noshki,20,0.0,20.0
+178,Dalbadin Cit,Dall Badin,Chaghai,20,0.0,20.0
+60,Mano Jan (H-30),Chilton Town,Quetta,20,1.0,19.0
+341,Pishin Bazar,Pishin,Pishin,19,0.0,19.0
+572,Theri Brahmani,Lehri,Sibi,19,0.0,19.0
+233,Nasirabad,Turbat,Kech At Turbat,19,0.0,19.0
+410,Naharkot,Barkhan,Barkhan,19,0.0,19.0
+482,Unknown_58,Usta Muhammad,Jaffarabad,19,0.0,19.0
+40,Shadizai (H-60),Chilton Town,Quetta,18,51.0,-33.0
+376,Sirkhawa,Musakhel,Musakhel,18,0.0,18.0
+315,Choutair,Sinjavi,Ziarat,18,11.0,7.0
+354,Behram Khan,Barshore,Pishin,18,0.0,18.0
+157,Sonmiani,Hub,Lasbela,18,0.0,18.0
+504,Musafirpur,Shinkai,Killa Saifullah,18,0.0,18.0
+359,Bostan,Karezat,Pishin,18,0.0,18.0
+220,Dandar,Turbat,Kech At Turbat,18,0.0,18.0
+543,Chhattar,Chattar,Nasirabad,17,0.0,17.0
+412,Rarkan,Barkhan,Barkhan,17,0.0,17.0
+522,Lahore,Loralai,Loralai,17,0.0,17.0
+134,Shoran,Sanni,Bolan,17,0.0,17.0
+313,Kawas,Ziarat,Ziarat,17,36.0,-19.0
+200,Sheikhan,Zhob,Zhob,17,0.0,17.0
+224,Sami,Turbat,Kech At Turbat,17,0.0,17.0
+294,Jabzai,Killa Abdullah,Killa Abdullah,17,0.0,17.0
+387,Mirpur,Gandawa,Jhal Magsi (kachhi),17,0.0,17.0
+52,Ismail (H-44),Chilton Town,Quetta,17,4.0,13.0
+383,Wah Hassan K,Musakhel,Musakhel,17,0.0,17.0
+260,Shoro,Panjpai,Mustung,16,0.0,16.0
+418,Nushki Jadid,Gandakha,Jaffarabad,16,0.0,16.0
+69,Suntsar,Jiwani,Gwadar,16,0.0,16.0
+280,Dasht-e-goha,Kalat,Kalat,16,0.0,16.0
+125,Badari,Wadh,Khuzdar,16,0.0,16.0
+126,Waheer,Wadh,Khuzdar,15,0.0,15.0
+558,Unknown_10,Tamboo,Nasirabad,15,0.0,15.0
+106,Gazgi,Khuzdar,Khuzdar,15,0.0,15.0
+215,Shinghar Nor,Sherani,Zhob,15,0.0,15.0
+334,Kohbun,Gowargo,Panjgur,15,0.0,15.0
+396,Parwar,Mashkai,Awaran,15,0.0,15.0
+404,Jalal Khan,Bhag,Bolan,15,0.0,15.0
+90,Rashoh,Kharan,Kharan,14,0.0,14.0
+478,Unknown_54,Usta Muhammad,Jaffarabad,14,0.0,14.0
+108,Ferozabad,Khuzdar,Khuzdar,14,0.0,14.0
+92,Sarawan,Kharan,Kharan,14,0.0,14.0
+435,Samoo,Jhat Pat,Jaffarabad,14,0.0,14.0
+417,Karia Phari,Gandakha,Jaffarabad,14,0.0,14.0
+133,Tunia,Sanni,Bolan,14,0.0,14.0
+58,Tirkha (H-32),Chilton Town,Quetta,14,3.0,11.0
+328,Bonistan,Panjgur,Panjgur,14,0.0,14.0
+290,Gulistan No.,Gulistan,Killa Abdullah,14,0.0,14.0
+331,Gichk,Gowargo,Panjgur,14,0.0,14.0
+259,Kirdgap,Panjpai,Mustung,14,0.0,14.0
+556,Manjhoo Shori,Tamboo,Nasirabad,14,0.0,14.0
+243,Zaringbug,Dasht,Kech At Turbat,13,0.0,13.0
+207,Sambazah,Zhob,Zhob,13,0.0,13.0
+196,Meena Bazar,Zhob,Zhob,13,0.0,13.0
+393,Camp Jhal Jh,Jhal Jhao,Awaran,13,0.0,13.0
+544,Dolat Ghari,Chattar,Nasirabad,13,0.0,13.0
+118,Goni Gresha,Naal,Khuzdar,13,0.0,13.0
+168,Welpat Shuma,Bela,Lasbela,13,0.0,13.0
+188,Ahmad Wal,Noshki,Noshki,13,0.0,13.0
+95,Soldan,Basima,Kharan,12,0.0,12.0
+437,(urban),Sohbatpur,Jaffarabad,12,0.0,12.0
+348,Hajian Shaka,Pishin,Pishin,12,0.0,12.0
+88,Jamark,Kharan,Kharan,12,0.0,12.0
+225,Shahrak,Turbat,Kech At Turbat,12,0.0,12.0
+244,Komeail,Dasht,Kech At Turbat,12,0.0,12.0
+205,Appo Zai,Zhob,Zhob,12,0.0,12.0
+452,Unknown_29,Usta Muhammad,Jaffarabad,12,0.0,12.0
+518,Wahvi,Duki,Loralai,11,0.0,11.0
+105,Balina Khatt,Khuzdar,Khuzdar,11,0.0,11.0
+208,Shaghalu,Kaker Khurasan,Zhob,11,0.0,11.0
+197,Lakaband,Zhob,Zhob,11,0.0,11.0
+50,Uc-46 Arbab,Chilton Town,Quetta,11,0.0,11.0
+451,Unknown_28,Usta Muhammad,Jaffarabad,11,0.0,11.0
+209,Qamardin Kar,Kaker Khurasan,Zhob,11,0.0,11.0
+239,Sia Gesi,Buleda,Kech At Turbat,11,0.0,11.0
+121,Aranji,Wadh,Khuzdar,11,0.0,11.0
+202,Nasirabad,Zhob,Zhob,11,0.0,11.0
+138,Chalgari,Bhag,Bolan,11,0.0,11.0
+240,Badai,Buleda,Kech At Turbat,10,0.0,10.0
+498,Loiband,Loi Band,Killa Saifullah,10,0.0,10.0
+97,Nag,Basima,Kharan,10,0.0,10.0
+16,Uc-19 Samand,Zarghoon Town,Quetta,10,0.0,10.0
+283,Mehmood Gohr,Kalat,Kalat,10,0.0,10.0
+254,Gomazi,Tump,Kech At Turbat,10,0.0,10.0
+83,Hud,Ormara,Gwadar,10,0.0,10.0
+113,Killi Alam K,Naal,Khuzdar,10,0.0,10.0
+66,Jhal Magsi,Jhal Magsi,Jhal Magsi (kachhi),10,0.0,10.0
+474,Unknown_50,Usta Muhammad,Jaffarabad,10,0.0,10.0
+162,Sheb,Uthal,Lasbela,10,0.0,10.0
+222,Pedrak,Turbat,Kech At Turbat,10,0.0,10.0
+63,Uc-27 Jafar,Chilton Town,Quetta,10,0.0,10.0
+415,Bagh Head,Gandakha,Jaffarabad,10,0.0,10.0
+427,Hafeezabad,Jhat Pat,Jaffarabad,10,0.0,10.0
+182,Taftan,Nokundi,Chaghai,10,0.0,10.0
+332,Keel Kaur,Gowargo,Panjgur,9,0.0,9.0
+198,Babar,Zhob,Zhob,9,0.0,9.0
+184,,Noshki,Noshki,9,0.0,9.0
+470,Unknown_46,Usta Muhammad,Jaffarabad,9,0.0,9.0
+287,Darozagi,Gulistan,Killa Abdullah,9,0.0,9.0
+81,Nalaint,Pasni,Gwadar,9,0.0,9.0
+473,Unknown_49,Usta Muhammad,Jaffarabad,9,0.0,9.0
+54,Aalamoo (H-42),Chilton Town,Quetta,9,2.0,7.0
+119,Shaha Nooran,Wadh,Khuzdar,9,0.0,9.0
+153,Pathra,Hub,Lasbela,9,0.0,9.0
+147,Aabgum,Mach,Bolan,9,0.0,9.0
+180,Chaghai,Dall Badin,Chaghai,9,0.0,9.0
+38,Kuchlak (H-61),Chilton Town,Quetta,9,73.0,-64.0
+154,Sakran,Hub,Lasbela,9,0.0,9.0
+374,Gulzar,Sui,Dera Bugti,8,0.0,8.0
+94,Shingir,Basima,Kharan,8,0.0,8.0
+568,Unknown_9,Tamboo,Nasirabad,8,0.0,8.0
+502,Akhtar Zai,Shinkai,Killa Saifullah,8,0.0,8.0
+529,Saddar Bori,Loralai,Loralai,8,0.0,8.0
+458,Unknown_35,Usta Muhammad,Jaffarabad,8,0.0,8.0
+49,Uc-47 Raisan,Chilton Town,Quetta,8,0.0,8.0
+221,Hoshab,Turbat,Kech At Turbat,8,0.0,8.0
+569,Babar Kach,Kut Mandai,Sibi,8,0.0,8.0
+476,Unknown_52,Usta Muhammad,Jaffarabad,8,0.0,8.0
+159,Kanraj,Uthal,Lasbela,8,0.0,8.0
+553,Gola Wah,Tamboo,Nasirabad,8,0.0,8.0
+426,Hafeezabad,Jhat Pat,Jaffarabad,7,0.0,7.0
+213,Ahmadi Dirga,Sherani,Zhob,7,0.0,7.0
+13,Haji Ghaibi (H-22),Zarghoon Town,Quetta,7,3.0,4.0
+47,Sabzal (H-52),Chilton Town,Quetta,7,11.0,-4.0
+257,Sheikhwasil,Mustung,Mustung,7,0.0,7.0
+508,Nasirabad,Duki,Loralai,7,0.0,7.0
+562,Unknown_14,Tamboo,Nasirabad,7,0.0,7.0
+79,Pasni South,Pasni,Gwadar,7,0.0,7.0
+86,Garang,Kharan,Kharan,7,0.0,7.0
+155,Winder,Hub,Lasbela,7,0.0,7.0
+203,Islamyar,Zhob,Zhob,7,0.0,7.0
+235,Darubli,Buleda,Kech At Turbat,7,0.0,7.0
+445,Sardar Sohbat Pur,Sohbatpur,Jaffarabad,7,0.0,7.0
+477,Unknown_53,Usta Muhammad,Jaffarabad,7,0.0,7.0
+67,Bagh,Bhag,Bolan,7,0.0,7.0
+432,Rojhan,Jhat Pat,Jaffarabad,6,0.0,6.0
+33,Shara Iqbal (H-1),Zarghoon Town,Quetta,6,5.0,1.0
+258,Panjpai,Panjpai,Mustung,6,0.0,6.0
+277,Zard,Kalat,Kalat,6,0.0,6.0
+158,Wayara,Uthal,Lasbela,6,0.0,6.0
+563,Unknown_15,Tamboo,Nasirabad,6,0.0,6.0
+112,Sar Raij,Naal,Khuzdar,6,0.0,6.0
+324,Sare Kalat T,Panjgur,Panjgur,6,0.0,6.0
+355,Bagh,Barshore,Pishin,6,0.0,6.0
+174,Welpat Janub,Bela,Lasbela,6,0.0,6.0
+32,Ghafoor Durrani (H-2),Zarghoon Town,Quetta,6,2.0,4.0
+122,Kanjier,Wadh,Khuzdar,6,0.0,6.0
+546,Shah Pur,Chattar,Nasirabad,6,0.0,6.0
+486,Unknown_63,Usta Muhammad,Jaffarabad,6,0.0,6.0
+561,Unknown_13,Tamboo,Nasirabad,6,0.0,6.0
+586,Nisao,Kahan,Kohlu,6,0.0,6.0
+559,Unknown_11,Tamboo,Nasirabad,6,0.0,6.0
+431,Rojhan,Jhat Pat,Jaffarabad,6,0.0,6.0
+120,Saroona,Wadh,Khuzdar,5,0.0,5.0
+551,Ali Abad,Tamboo,Nasirabad,5,0.0,5.0
+403,Mehram,Bhag,Bolan,5,0.0,5.0
+552,Ali Abad,Tamboo,Nasirabad,5,0.0,5.0
+453,Unknown_30,Usta Muhammad,Jaffarabad,5,0.0,5.0
+146,Mushkaf,Dhadar,Bolan,5,0.0,5.0
+61,Hudda (H-29),Chilton Town,Quetta,5,8.0,-3.0
+347,Gangalzai,Pishin,Pishin,5,0.0,5.0
+436,Unknown_62,Jhat Pat,Jaffarabad,5,0.0,5.0
+123,Loop,Wadh,Khuzdar,5,0.0,5.0
+316,Saddar Samalan,Sinjavi,Ziarat,5,30.0,-25.0
+0,Hanna (H-65),Zarghoon Town,Quetta,5,34.0,-29.0
+519,Wahvi,Duki,Loralai,5,0.0,5.0
+311,Zandra,Ziarat,Ziarat,5,33.0,-28.0
+533,Unknown_21,Loralai,Loralai,5,0.0,5.0
+275,Sadar Surab,Surab,Kalat,5,0.0,5.0
+304,Gurdinapki,Chaman,Killa Abdullah,5,0.0,5.0
+135,Haftwali,Sanni,Bolan,4,0.0,4.0
+511,Thal,Duki,Loralai,4,0.0,4.0
+276,Marap,Surab,Kalat,4,0.0,4.0
+496,Sheren Jogizai,Killa Saifullah,Killa Saifullah,4,0.0,4.0
+455,Unknown_32,Usta Muhammad,Jaffarabad,4,0.0,4.0
+465,Unknown_41,Usta Muhammad,Jaffarabad,4,0.0,4.0
+297,Mehmoodabad,Chaman,Killa Abdullah,4,0.0,4.0
+565,Unknown_17,Tamboo,Nasirabad,4,0.0,4.0
+241,Kunchti,Dasht,Kech At Turbat,4,0.0,4.0
+8,Tareen (H-36),Zarghoon Town,Quetta,4,1.0,3.0
+44,Chashma jeo (H-55),Chilton Town,Quetta,4,6.0,-2.0
+351,Mando Zai,Barshore,Pishin,4,0.0,4.0
+12,Haji Quadus (H-23),Zarghoon Town,Quetta,4,3.0,1.0
+145,Kot Raisani,Dhadar,Bolan,4,0.0,4.0
+466,Unknown_42,Usta Muhammad,Jaffarabad,4,0.0,4.0
+472,Unknown_48,Usta Muhammad,Jaffarabad,4,0.0,4.0
+480,Unknown_56,Usta Muhammad,Jaffarabad,4,0.0,4.0
+55,Satellite Town (H-35),Chilton Town,Quetta,4,6.0,-2.0
+469,Unknown_45,Usta Muhammad,Jaffarabad,4,0.0,4.0
+124,Wadh,Wadh,Khuzdar,4,0.0,4.0
+111,Baghbana,Khuzdar,Khuzdar,4,0.0,4.0
+46,Pashtoon Bagh (H-53),Chilton Town,Quetta,4,17.0,-13.0
+450,Unknown_27,Usta Muhammad,Jaffarabad,4,0.0,4.0
+479,Unknown_55,Usta Muhammad,Jaffarabad,3,0.0,3.0
+448,Unknown_25,Usta Muhammad,Jaffarabad,3,0.0,3.0
+425,Hafeezabad,Jhat Pat,Jaffarabad,3,0.0,3.0
+566,Unknown_18,Tamboo,Nasirabad,3,0.0,3.0
+21,Said Abad (H-14),Zarghoon Town,Quetta,3,4.0,-1.0
+583,Unknown_1,Sibi,Sibi,3,0.0,3.0
+256,Splingi,Dasht,Mustung,3,0.0,3.0
+9,Uc-26 Imdad,Zarghoon Town,Quetta,3,0.0,3.0
+449,Unknown_26,Usta Muhammad,Jaffarabad,3,0.0,3.0
+434,Samoo,Jhat Pat,Jaffarabad,3,0.0,3.0
+430,Rojhan,Jhat Pat,Jaffarabad,3,0.0,3.0
+457,Unknown_34,Usta Muhammad,Jaffarabad,3,0.0,3.0
+464,Unknown_40,Usta Muhammad,Jaffarabad,3,0.0,3.0
+183,Nokundi,Nokundi,Chaghai,3,0.0,3.0
+321,Gramkan,Panjgur,Panjgur,3,0.0,3.0
+326,Chitkan,Panjgur,Panjgur,3,0.0,3.0
+454,Unknown_31,Usta Muhammad,Jaffarabad,3,0.0,3.0
+286,Abdul Rehman,Gulistan,Killa Abdullah,3,0.0,3.0
+237,Mehaz,Buleda,Kech At Turbat,3,0.0,3.0
+475,Unknown_51,Usta Muhammad,Jaffarabad,3,0.0,3.0
+485,Unknown_61,Usta Muhammad,Jaffarabad,2,0.0,2.0
+229,Gokdan,Turbat,Kech At Turbat,2,0.0,2.0
+306,Merayl Zai,Chaman,Killa Abdullah,2,0.0,2.0
+301,Gurdinapki,Chaman,Killa Abdullah,2,0.0,2.0
+96,Plantak,Basima,Kharan,2,0.0,2.0
+288,Segi,Gulistan,Killa Abdullah,2,0.0,2.0
+78,Pasni North,Pasni,Gwadar,2,0.0,2.0
+509,Saddar Duki,Duki,Loralai,2,0.0,2.0
+236,Bit Bulleda,Buleda,Kech At Turbat,2,0.0,2.0
+263,Mustung - I,Mustung,Mustung,2,0.0,2.0
+234,Nag,Buleda,Kech At Turbat,2,0.0,2.0
+24,Uc-10 Zulfiq,Zarghoon Town,Quetta,2,0.0,2.0
+541,Manjhoo,Baba kot,Nasirabad,2,0.0,2.0
+483,Unknown_59,Usta Muhammad,Jaffarabad,2,0.0,2.0
+484,Unknown_60,Usta Muhammad,Jaffarabad,2,0.0,2.0
+467,Unknown_43,Usta Muhammad,Jaffarabad,2,0.0,2.0
+349,Machan,Pishin,Pishin,2,0.0,2.0
+169,Gadore,Bela,Lasbela,2,0.0,2.0
+460,Unknown_37,Usta Muhammad,Jaffarabad,2,0.0,2.0
+462,Unknown_38,Usta Muhammad,Jaffarabad,2,0.0,2.0
+327,Sordo,Panjgur,Panjgur,2,0.0,2.0
+217,Mughal Kot,Sherani,Zhob,2,0.0,2.0
+201,Gunj Muhalla,Zhob,Zhob,2,0.0,2.0
+441,Khudadad,Sohbatpur,Jaffarabad,2,0.0,2.0
+382,Zam,Musakhel,Musakhel,2,0.0,2.0
+375,Kingri,Musakhel,Musakhel,2,0.0,2.0
+36,Aghbarg (H-63),Chilton Town,Quetta,2,30.0,-28.0
+433,Samoo,Jhat Pat,Jaffarabad,2,0.0,2.0
+143,Haji Shaher,Dhadar,Bolan,2,0.0,2.0
+114,Ornach,Naal,Khuzdar,2,0.0,2.0
+132,Chashma,Zehri,Khuzdar,2,0.0,2.0
+400,Killa Abdull,Killa Abdullah,Killa Abdullah,2,0.0,2.0
+4,Labour Colony (H-41),Zarghoon Town,Quetta,1,1.0,0.0
+557,Manjhoo Shori,Tamboo,Nasirabad,1,0.0,1.0
+463,Unknown_39,Usta Muhammad,Jaffarabad,1,0.0,1.0
+487,Unknown_64,Usta Muhammad,Jaffarabad,1,0.0,1.0
+378,Musakhel Sad,Musakhel,Musakhel,1,0.0,1.0
+149,Kolpur,Mach,Bolan,1,0.0,1.0
+391,Gishkaur,Awaran,Awaran,1,0.0,1.0
+447,Unknown_24,Usta Muhammad,Jaffarabad,1,0.0,1.0
+110,Tooktak,Khuzdar,Khuzdar,1,0.0,1.0
+140,Chander,Dhadar,Bolan,1,0.0,1.0
+401,Ghoshki (Ziarat Town),Ziarat,Ziarat,1,4.0,-3.0
+115,Hazar Ganji,Naal,Khuzdar,1,0.0,1.0
+571,Theri Brahmani,Lehri,Sibi,1,0.0,1.0
+550,Quba Sher Khan,Dera murad jamali,Nasirabad,1,0.0,1.0
+532,Unknown_20,Loralai,Loralai,1,0.0,1.0
+535,Unknown_23,Loralai,Loralai,1,0.0,1.0
+539,Gola Wah,Baba kot,Nasirabad,1,0.0,1.0
+28,Malik Akhter (H-6),Zarghoon Town,Quetta,1,2.0,-1.0
+582,Talli,Sibi,Sibi,1,0.0,1.0
+85,Jangian,Kharan,Kharan,1,0.0,1.0
+23,Sadiq Shaheed (H-11),Zarghoon Town,Quetta,1,2.0,-1.0
+564,Unknown_16,Tamboo,Nasirabad,1,0.0,1.0
+72,Pishukan,Gwadar,Gwadar,1,0.0,1.0
+285,Chappar,Kalat,Kalat,1,0.0,1.0
+104,Khand,Khuzdar,Khuzdar,1,0.0,1.0
+505,Gharbi Looni,Duki,Loralai,1,0.0,1.0
+456,Unknown_33,Usta Muhammad,Jaffarabad,1,0.0,1.0
+471,Unknown_47,Usta Muhammad,Jaffarabad,1,0.0,1.0
+468,Unknown_44,Usta Muhammad,Jaffarabad,1,0.0,1.0
+185,Noshki Bazar,Noshki,Noshki,1,0.0,1.0
+339,Huram Zai,Pishin,Pishin,1,0.0,1.0
+322,Khudabadan -,Panjgur,Panjgur,1,0.0,1.0
+489,Unknown_66,Usta Muhammad,Jaffarabad,1,0.0,1.0
+18,Killa Kasi (H-17),Zarghoon Town,Quetta,1,2.0,-1.0
+20,Marriabad (H-15),Zarghoon Town,Quetta,1,1.0,0.0
+307,Serkitabi,Chaman,Killa Abdullah,1,0.0,1.0
+300,Farkhi,Chaman,Killa Abdullah,1,0.0,1.0
+298,Old Chaman,Chaman,Killa Abdullah,1,0.0,1.0
+490,Unknown_7,Usta Muhammad,Jaffarabad,1,0.0,1.0
+7,Sirki (H-38),Zarghoon Town,Quetta,0,7.0,-7.0
+6,Chaman Phatak (H-25),Zarghoon Town,Quetta,0,2.0,-2.0
+5,Gol Masjid (H-39),Zarghoon Town,Quetta,0,6.0,-6.0
+3,Industrial (H-48),Zarghoon Town,Quetta,0,2.0,-2.0
+15,Uc-20 Ghafoo,Zarghoon Town,Quetta,0,0.0,0.0
+11,Afghan (H-24),Zarghoon Town,Quetta,0,1.0,-1.0
+10,Uc-25 Chaman,Zarghoon Town,Quetta,0,0.0,0.0
+30,Uc-4 Baldia,Zarghoon Town,Quetta,0,0.0,0.0
+29,Patel (H-5),Zarghoon Town,Quetta,0,4.0,-4.0
+579,Marghzani,Sibi,Sibi,0,0.0,0.0
+576,Babar Kach,Sibi,Sibi,0,0.0,0.0
+14,Uc-21 Barees,Zarghoon Town,Quetta,0,0.0,0.0
+42,Qambrani (H-57),Chilton Town,Quetta,0,6.0,-6.0
+371,Sui,Sui,Dera Bugti,0,0.0,0.0
+370,Baiker,Phellawagh,Dera Bugti,0,0.0,0.0
+37,Baleli (H-62),Chilton Town,Quetta,0,26.0,-26.0
+173,Welpat Janub,Bela,Lasbela,0,0.0,0.0
+172,Welpat Janub,Bela,Lasbela,0,0.0,0.0
+171,Welpat Janub,Bela,Lasbela,0,0.0,0.0
+350,Manzari,Pishin,Pishin,0,0.0,0.0
+365,Patra Lope,Dera Bugti,Dera Bugti,0,0.0,0.0
+45,Poodgali (H-54),Chilton Town,Quetta,0,1.0,-1.0
+368,Phellawagh,Phellawagh,Dera Bugti,0,0.0,0.0
+62,Uc-28 Forest,Chilton Town,Quetta,0,0.0,0.0
+59,Deba (H-31),Chilton Town,Quetta,0,6.0,-6.0
+57,Wahdat Colony (H-33),Chilton Town,Quetta,0,3.0,-3.0
+406,Bela,Bela,Lasbela,0,0.0,0.0
+41,Lore Karez (H-58),Chilton Town,Quetta,0,6.0,-6.0
+399,Uc-12 Ghilza,Zarghoon Town,Quetta,0,0.0,0.0
+35,Zarkoo (H-66),Chilton Town,Quetta,0,9.0,-9.0
+137,Sanni,Sanni,Bolan,0,0.0,0.0
+156,Sonmiani,Hub,Lasbela,0,0.0,0.0
+402,Dera Bugti T,Dera Bugti,Dera Bugti,0,0.0,0.0
+1,Nawa Killi (H-50),Zarghoon Town,Quetta,0,7.0,-7.0
+554,Gola Wah,Tamboo,Nasirabad,0,0.0,0.0
+575,Babar Kach,Sangan,Sibi,0,0.0,0.0
+574,Unknown_2,Lehri,Sibi,0,0.0,0.0
+548,Monjhooti,Dera murad jamali,Nasirabad,0,0.0,0.0
+31,Liaqat Bazar (H-3),Zarghoon Town,Quetta,0,6.0,-6.0
+488,Unknown_65,Usta Muhammad,Jaffarabad,0,0.0,0.0
+481,Unknown_57,Usta Muhammad,Jaffarabad,0,0.0,0.0
+223,Absar,Turbat,Kech At Turbat,0,0.0,0.0
+64,Kosh Kalat,Turbat,Kech At Turbat,0,0.0,0.0
+219,Turbat,Turbat,Kech At Turbat,0,0.0,0.0
+218,Baloor,Turbat,Kech At Turbat,0,0.0,0.0
+323,Khudabadan -,Panjgur,Panjgur,0,0.0,0.0
+216,Mughal Kot,Sherani,Zhob,0,0.0,0.0
+333,Dasht Shahba,Gowargo,Panjgur,0,0.0,0.0
+340,Alizai,Pishin,Pishin,0,0.0,0.0
+206,Wala Akram,Zhob,Zhob,0,0.0,0.0
+204,Babu Muhalla,Zhob,Zhob,0,0.0,0.0
+461,Unknown_38,Usta Muhammad,Jaffarabad,0,0.0,0.0
+459,Unknown_36,Usta Muhammad,Jaffarabad,0,0.0,0.0
+194,Shahabzai,Zhob,Zhob,0,0.0,0.0
+330,Washbood,Panjgur,Panjgur,0,0.0,0.0
+366,Sangailah,Dera Bugti,Dera Bugti,0,0.0,0.0
+170,Welpat Janub,Bela,Lasbela,0,0.0,0.0
+101,Zerina Khatt,Khuzdar,Khuzdar,0,0.0,0.0
+102,Zeedi,Khuzdar,Khuzdar,0,0.0,0.0
+524,Saddar Bori,Loralai,Loralai,0,0.0,0.0
+525,Saddar Bori,Loralai,Loralai,0,0.0,0.0
+513,Unknown_5,Duki,Loralai,0,0.0,0.0
+514,Unknown_6,Duki,Loralai,0,0.0,0.0
+310,Agbarg,Dobandi,Killa Abdullah,0,0.0,0.0
+305,Boza,Chaman,Killa Abdullah,0,0.0,0.0
+303,Gurdinapki,Chaman,Killa Abdullah,0,0.0,0.0
+320,Issai,Panjgur,Panjgur,0,0.0,0.0
+99,Ladgasht,Mushkhel,Kharan,0,0.0,0.0
+497,Tabli,Killa Saifullah,Killa Saifullah,0,0.0,0.0
+302,Gurdinapki,Chaman,Killa Abdullah,0,0.0,0.0
+299,Chaman,Chaman,Killa Abdullah,0,0.0,0.0
+77,Pasni North,Pasni,Gwadar,0,0.0,0.0
+76,Pasni North,Pasni,Gwadar,0,0.0,0.0
+75,Pasni North,Pasni,Gwadar,0,0.0,0.0
+278,Nicharah,Kalat,Kalat,0,0.0,0.0
+528,Saddar Bori,Loralai,Loralai,0,0.0,0.0
+530,Tore,Loralai,Loralai,0,0.0,0.0
+526,Saddar Bori,Loralai,Loralai,0,0.0,0.0
+527,Saddar Bori,Loralai,Loralai,0,0.0,0.0
+516,Viala Duki,Duki,Loralai,0,0.0,0.0
+515,Unknown_8,Duki,Loralai,0,0.0,0.0
+17,Balochi Street (H-18),Zarghoon Town,Quetta,0,3.0,-3.0
+536,Unknown_3,Loralai,Loralai,0,0.0,0.0
+537,Unknown_4,Loralai,Loralai,0,0.0,0.0
+531,Tore,Loralai,Loralai,0,0.0,0.0
+534,Unknown_22,Loralai,Loralai,0,0.0,0.0
+227,Sarikhan,Turbat,Kech At Turbat,0,0.0,0.0
+251,Gayab,Tump,Kech At Turbat,0,0.0,0.0
+247,Tagram,Tump,Kech At Turbat,0,0.0,0.0
+262,Khadkocha,Mustung,Mustung,0,0.0,0.0
+19,Uc-16 Nasira,Zarghoon Town,Quetta,0,0.0,0.0
+542,Manjhoo,Baba kot,Nasirabad,0,0.0,0.0
+567,Unknown_19,Tamboo,Nasirabad,0,0.0,0.0
+560,Unknown_12,Tamboo,Nasirabad,0,0.0,0.0
+273,Anjeera,Surab,Kalat,0,0.0,0.0
+22,Alamdar (H-13),Zarghoon Town,Quetta,0,7.0,-7.0
+253,Bullo,Tump,Kech At Turbat,0,0.0,0.0
+2,Kotwal (H-49),Zarghoon Town,Quetta,0,14.0,-14.0
+580,Marghzani,Sibi,Sibi,0,0.0,0.0
+587,Kahan,Kahan,Kohlu,0,0.0,0.0
+25,Muhammad Ali (H-9),Zarghoon Town,Quetta,0,1.0,-1.0
+26,Sardar Essa Khan (H-8),Zarghoon Town,Quetta,0,0.0,0.0
+27,Faqir Muhammad (H-7),Zarghoon Town,Quetta,0,2.0,-2.0
